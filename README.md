@@ -42,6 +42,9 @@ GBM versus Ornstein-Uhlenbeck Monte Carlo forecasts on Brent crude, and one-day 
 **[Storage Arbitrage Calculator](https://github.com/Paul-Roseau/energy-trading-analytics/tree/main/projects/03_storage_arbitrage)**  
 Sell-now versus store decision for a hedged diesel cargo in contango: P&L breakdown, break-even contango and break-even financing rate.
 
+**[Energy Options Pricing](https://github.com/Paul-Roseau/energy-trading-analytics/tree/main/projects/04_energy_options)**  
+Black-76 pricing and desk greeks for Brent futures options, an implied volatility solver, and Monte Carlo pricing of average price and barrier options with a control variate and the Broadie-Glasserman-Kou correction.
+
 **[Power Market Analytics](https://github.com/Paul-Roseau/power-market-analytics)**  
 Day-ahead power prices and generation from ENTSO-E: negative prices, solar capture rate falling from 103% in January to 40% in April in Poland, and battery arbitrage with an exact dynamic-programming optimiser across durations.
 
